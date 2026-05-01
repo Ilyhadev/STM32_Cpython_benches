@@ -1,0 +1,10 @@
+../Src/main.c:63:10:bench_gpio_toggle	24	static
+../Src/main.c:78:10:bench_floating_math	48	static
+../Src/main.c:94:10:bench_string_formatting	240	static
+../Src/main.c:113:10:bench_struck_pack	64	static
+../Src/main.c:134:5:main	296	static
+../Src/main.c:201:6:SystemClock_Config	96	static
+../Src/main.c:248:13:MX_TIM2_Init	40	static
+../Src/main.c:293:13:MX_USART1_UART_Init	8	static
+../Src/main.c:341:13:MX_GPIO_Init	48	static
+../Src/main.c:375:6:Error_Handler	8	static,ignoring_inline_asm
